@@ -26,9 +26,9 @@ def send_overdue_task_alerts():
             )
         if not users:
             users = ["Administrator"]
-        for user in user:
+        for user in users:
             tasks_by_user.setdefault(user, []).append(t)
-    for user,tasks in tasks_by_user.tiemss():
+    for user,tasks in tasks_by_user.items():
         lines = [
             f"- <b>{t.parent}</b>: {t.task_title} ({t.department}) — Due: {t.due_date}"
             for t in tasks
