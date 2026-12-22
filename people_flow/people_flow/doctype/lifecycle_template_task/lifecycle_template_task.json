@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-21 11:39:40.585546",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "task_title",
+  "department",
+  "assigned_role",
+  "due_offset_days",
+  "mandatory"
+ ],
+ "fields": [
+  {
+   "fieldname": "task_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Task Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Department",
+   "options": "HR\nIT\nFinance\nAdmin\nManager",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_role",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned Role",
+   "options": "Role"
+  },
+  {
+   "default": "0",
+   "description": "Negative = Before joining/exit date,\nPositive = After",
+   "fieldname": "due_offset_days",
+   "fieldtype": "Int",
+   "label": "Due Offset (Days)"
+  },
+  {
+   "default": "1",
+   "fieldname": "mandatory",
+   "fieldtype": "Check",
+   "label": "Mandatory"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-21 11:45:12.059050",
+ "modified_by": "Administrator",
+ "module": "People Flow",
+ "name": "Lifecycle Template Task",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

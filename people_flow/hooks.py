@@ -279,3 +279,29 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+scheduler_events = {
+    "daily": [
+        "people_flow.tasks.send_overdue_task_alerts",
+    ],
+}
+
+fixtures = [
+    {
+        "dt": "Workspace",
+        "filters": [["name", "=", "People Flow"]],
+    },
+    {
+        "dt": "Number Card",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "Open Onboardings",
+                    "Open Offboardings",
+                    "Completed Cases",
+                ],
+            ]
+        ],
+    },
+]
