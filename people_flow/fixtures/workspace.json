@@ -1,7 +1,7 @@
 [
  {
   "charts": [],
-  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Welcome to the People Flow workspace\"}}, {\"type\": \"paragraph\", \"data\": {\"text\": \"Click on the \\u22ef menu to edit\"}}]",
+  "content": "[{\"id\": \"56npoyV3pM\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eWelcome to the People Flow workspace\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"h_Vtbz3knD\", \"type\": \"paragraph\", \"data\": {\"text\": \"Click on the \\u22ef menu to edit\", \"col\": 12}}, {\"id\": \"fqfGdcrnJw\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Completed Cases\", \"col\": 4}}, {\"id\": \"Kko-1QIWi7\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Onboarding\", \"col\": 4}}, {\"id\": \"mA3P2seusT\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Offboardings\", \"col\": 4}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -15,22 +15,22 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-21 17:55:07.523685",
+  "modified": "2026-12-22 10:50:39.667854",
   "module": "People Flow",
   "module_onboarding": null,
   "name": "People Flow",
   "number_cards": [
    {
-    "label": null,
+    "label": "Completed Cases",
+    "number_card_name": "Completed Cases"
+   },
+   {
+    "label": "Open Onboarding",
     "number_card_name": "Open Onboarding"
    },
    {
-    "label": null,
+    "label": "Open Offboardings",
     "number_card_name": "Open Offboardings"
-   },
-   {
-    "label": null,
-    "number_card_name": "Completed Cases"
    }
   ],
   "parent_page": "",
@@ -39,50 +39,7 @@
   "restrict_to_domain": null,
   "roles": [],
   "sequence_id": 57.0,
-  "shortcuts": [
-   {
-    "color": null,
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Lifecycle Case",
-    "link_to": "Lifecycle Case",
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "DocType",
-    "url": null
-   },
-   {
-    "color": null,
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Lifecycle Template",
-    "link_to": "Lifecycle Template",
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "DocType",
-    "url": null
-   },
-   {
-    "color": null,
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Overdue Alerts",
-    "link_to": "Notification Log",
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "DocType",
-    "url": null
-   }
-  ],
+  "shortcuts": [],
   "standard": 0,
   "title": "People Flow",
   "type": "Workspace"
